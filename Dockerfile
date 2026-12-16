@@ -96,7 +96,8 @@ RUN echo 'codex --dangerously-bypass-approvals-and-sandbox -m gpt-6-luna' > /roo
 # 10) 安装 omnigent
 RUN uv tool install --python /usr/bin/python "${OMNIGENT_PACKAGE}" && \
     ln -sfn /root/.local/bin/omnigent /usr/local/bin/omnigent && \
-    ln -sfn /root/.local/bin/omni /usr/local/bin/omni
+    ln -sfn /root/.local/bin/omni /usr/local/bin/omni && \
+    find /root/.local/share -type f -name claude -exec ln -sf \{\} /usr/local/bin/claude \;
 
 EXPOSE 8981 8982
 WORKDIR /data/workspace

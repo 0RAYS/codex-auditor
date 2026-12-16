@@ -1,4 +1,4 @@
-# Server = https://mirrors.xtom.us/archlinuxcn/$arch
+# Server = https://mirror-cdn.xtom.com/archlinuxcn/$arch
 # Server = https://mirrors.ocf.berkeley.edu/archlinuxcn/$arch
 Server = https://mirrors.ustc.edu.cn/archlinuxcn/$arch
 Server = https://mirrors.tuna.tsinghua.edu.cn/archlinuxcn/$arch
